@@ -13,7 +13,7 @@ FSM 기반 상태 제어 로직으로 설계되어 안정성과 유지보수성�
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/31120543-d8fe-4d8e-a32e-1738037dbe6e" />
 <br>
 
-본 시스템은 이후 **[서버·DB·Wi-Fi 기반 보안 금고 관리 서비스](https://github.com/jihoon-studio/Project-SSS.git)**로 확장되었습니다.
+본 시스템은 이후 [서버·DB·Wi-Fi 기반 보안 금고 관리 서비스](https://github.com/jihoon-studio/Project-SSS.git)로 확장되었습니다.
 
 ---
 
